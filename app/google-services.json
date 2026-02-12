@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "697896334339",
+    "project_id": "spmc-1c0cc",
+    "storage_bucket": "spmc-1c0cc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697896334339:android:4f9045d217ac4c93b30a36",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697896334339-07bs37k3uhc933nb1sjd4gmfeq0t920u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAO9u0b_vbZupyRUr1sgT2tkn-kdaOPpRc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697896334339-07bs37k3uhc933nb1sjd4gmfeq0t920u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697896334339:android:695af07a0b43927eb30a36",
+        "android_client_info": {
+          "package_name": "com.example.spmc_staffapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697896334339-07bs37k3uhc933nb1sjd4gmfeq0t920u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAO9u0b_vbZupyRUr1sgT2tkn-kdaOPpRc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697896334339-07bs37k3uhc933nb1sjd4gmfeq0t920u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
